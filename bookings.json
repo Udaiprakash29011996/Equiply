@@ -1,0 +1,125 @@
+[
+  {
+    "id": "BK-1774636470976-6J0BT",
+    "scientistName": "Udai Prakash",
+    "scientistPhone": "8375944434",
+    "dateOfEntry": "2026-03-27",
+    "timeOfEntry": "00:04",
+    "bookingArea": "Containment Lab",
+    "equipments": [
+      "Rapid Mixer Granulator (RMG)",
+      "Tablet Compression Machine"
+    ],
+    "dateRequired": "2026-03-29",
+    "timePeriodFrom": "04:09",
+    "timePeriodTo": "05:10",
+    "remarks": "",
+    "createdAt": "2026-03-27T18:34:30.976Z"
+  },
+  {
+    "id": "BK-1774639919276-7HCQZ",
+    "scientistName": "Udai Prakash",
+    "scientistPhone": "8375944434",
+    "dateOfEntry": "2026-03-27",
+    "timeOfEntry": "01:00",
+    "bookingArea": "OSD Lab",
+    "equipments": [
+      "Fluid Bed Dryer (FBD)",
+      "Capsule Filling Machine"
+    ],
+    "dateRequired": "2026-04-04",
+    "timePeriodFrom": "07:06",
+    "timePeriodTo": "08:07",
+    "remarks": "",
+    "createdAt": "2026-03-27T19:31:59.276Z"
+  },
+  {
+    "id": "BK-1774641001482-XGWEB",
+    "scientistName": "udai prakash",
+    "scientistPhone": "56780",
+    "dateOfEntry": "2026-03-28",
+    "timeOfEntry": "01:16",
+    "bookingArea": "Containment Lab",
+    "equipments": [
+      "Rapid Mixer Granulator (RMG)",
+      "Quadro Co-Mill",
+      "V-Blender / Double Cone Blender",
+      "Capsule Filling Machine",
+      "Coating Machine",
+      "Fluid Bed Dryer (FBD)",
+      "Tablet Compression Machine"
+    ],
+    "dateRequired": "2026-03-28",
+    "timePeriodFrom": "04:44",
+    "timePeriodTo": "08:26",
+    "remarks": "sdag",
+    "createdAt": "2026-03-27T19:50:01.482Z"
+  },
+  {
+    "id": "BK-1774641096123-DK405",
+    "scientistName": "fyui",
+    "scientistPhone": "r56789",
+    "dateOfEntry": "2026-03-28",
+    "timeOfEntry": "01:20",
+    "bookingArea": "OSD Lab",
+    "equipments": [
+      "Rapid Mixer Granulator (RMG)"
+    ],
+    "dateRequired": "2026-03-29",
+    "timePeriodFrom": "07:27",
+    "timePeriodTo": "07:40",
+    "remarks": "sfghjkl",
+    "createdAt": "2026-03-27T19:51:36.123Z"
+  },
+  {
+    "id": "BK-1774643495201-UX81X",
+    "scientistName": "Udai Prakash",
+    "scientistPhone": "8375944434",
+    "dateOfEntry": "2026-03-28",
+    "timeOfEntry": "02:00",
+    "bookingArea": "Containment Lab",
+    "equipments": [
+      "Fluid Bed Dryer (FBD)",
+      "V-Blender / Double Cone Blender"
+    ],
+    "dateRequired": "2026-03-29",
+    "timePeriodFrom": "08:35",
+    "timePeriodTo": "17:07",
+    "remarks": "Cleaning Required",
+    "createdAt": "2026-03-27T20:31:35.201Z"
+  },
+  {
+    "id": "BK-1774684089808-E6IWR",
+    "scientistName": "Udai Prakash",
+    "scientistPhone": "8375944434",
+    "dateOfEntry": "2026-03-28",
+    "timeOfEntry": "13:16",
+    "bookingArea": "Containment Lab",
+    "equipments": [
+      "V-Blender / Double Cone Blender",
+      "Fluid Bed Dryer (FBD)",
+      "Rapid Mixer Granulator (RMG)"
+    ],
+    "dateRequired": "2026-03-29",
+    "timePeriodFrom": "22:17",
+    "timePeriodTo": "23:30",
+    "remarks": "No",
+    "createdAt": "2026-03-28T07:48:09.808Z"
+  },
+  {
+    "id": "BK-1774687985866-TW67B",
+    "scientistName": "Rajni",
+    "scientistPhone": "987654321",
+    "dateOfEntry": "2026-03-28",
+    "timeOfEntry": "14:19",
+    "bookingArea": "Containment Lab",
+    "equipments": [
+      "Coating Machine"
+    ],
+    "dateRequired": "2026-03-29",
+    "timePeriodFrom": "08:30",
+    "timePeriodTo": "10:30",
+    "remarks": "0.1 mm nozzle is required.",
+    "createdAt": "2026-03-28T08:53:05.866Z"
+  }
+]
